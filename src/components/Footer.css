@@ -1,0 +1,134 @@
+
+  .footer-box {
+    background-color: #8a7676;
+    padding: 50px 20px 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+
+  .social-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #bbb6b6;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.05);
+  }
+
+  .socialContainer {
+    width: 52px;
+    height: 52px;
+    background-color: rgb(226, 104, 23);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    overflow: hidden;
+    transition-duration: 0.3s;
+    cursor: pointer;
+  }
+
+  .socialContainer:active {
+    transform: scale(0.9);
+    transition-duration: 0.3s;
+  }
+
+  .socialIcon {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1); 
+    transition: transform 0.3s ease;
+  }
+
+  .socialContainer:hover .socialIcon {
+    animation: slide-in-top 0.3s both;
+    transform: scale(1.1);
+  }
+
+
+  .containerOne:hover {
+    background-color: #d62976; 
+  }
+  .containerTwo:hover {
+    background-color: #e4405f; 
+  }
+  .containerThree:hover {
+    background-color: #0072b1; 
+  }
+  .containerFour:hover {
+    background-color: #25d366; 
+  }
+
+
+  @keyframes slide-in-top {
+    0% {
+      transform: translateY(-50px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+
+  .footer-text {
+    font-size: 14px;
+    color: #777;
+    margin-top: 10px;
+  }
+
+
+  @media (max-width: 600px) {
+    .social-card {
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .socialContainer {
+      width: 45px;
+      height: 45px;
+    }
+
+    .socialIcon {
+      width: 20px;
+      height: 20px;
+    }
+
+    .footer-text {
+      font-size: 13px;
+    }
+  }
+
+
+  @media (min-width: 1024px) {
+    .footer-box {
+      padding: 70px 0 40px;
+    }
+
+    .social-card {
+      gap: 25px;
+      padding: 30px 40px;
+    }
+
+    .socialContainer {
+      width: 60px;
+      height: 60px;
+    }
+
+    .socialIcon {
+      width: 28px;
+      height: 28px;
+    }
+
+    .footer-text {
+      font-size: 15px;
+    }
+  }

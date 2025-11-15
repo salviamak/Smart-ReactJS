@@ -1,0 +1,140 @@
+
+    .connexionBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #e5e5e5;
+    }
+
+    .connexion-item {
+    background-color: #fff;
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center; 
+    }
+
+    .connexionBox h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #111;
+    }
+
+
+    .item-connexion {
+    align-self: flex-start;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 10px;
+    }
+
+
+    .connexionInput {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .connexionInput:focus {
+    border-color: #f47c3c;
+    box-shadow: 0 0 5px rgba(244, 124, 60, 0.3);
+    }
+
+
+    .btnConnexion {
+    background-color: #f47c3c;
+    color: white;
+    width: 40%;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btnConnexion:hover {
+    background-color: #d96500;
+    transform: scale(1.05);
+    }
+
+    .forgot,
+    .register {
+    text-decoration: none;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 5px;
+    }
+
+    .forgot {
+    color: #666;
+    }
+
+    .register {
+    color: #f47c3c;
+    font-weight: 600;
+    }
+
+    .register:hover {
+    text-decoration: underline;
+    }
+
+
+    @media (max-width: 600px) {
+    .connexion-item {
+        width: 90%;
+        padding: 30px 25px;
+    }
+
+    .connexionBox h1 {
+        font-size: 24px;
+    }
+
+    .connexionInput {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    .btnConnexion {
+        width: 50%;
+        font-size: 13px;
+        padding: 8px;
+    }
+    }
+
+
+    @media (min-width: 1024px) {
+    .connexion-item {
+        padding: 50px 45px;
+        max-width: 400px;
+    }
+
+    .connexionBox h1 {
+        font-size: 30px;
+    }
+
+    .connexionInput {
+        font-size: 16px;
+    }
+
+    .btnConnexion {
+        width: 35%;
+        font-size: 14px;
+    }
+    }
