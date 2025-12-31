@@ -5,11 +5,11 @@ import photoPro from "../assets/user.png";
 const Profil = () => {
   const [isEditing, setIsEditing] = useState(false);
   const [profil, setProfil] = useState({
-    nom: "Kennedy",
-    prenom: "Grasny",
-    telephone: "+242 06 00 00 00",
-    email: "grasny.kennedy@example.com",
-    adresse: "123 Rue Exemple, Ville, Pays",
+    nom: "",
+    prenom: "",
+    telephone: "",
+    email: "",
+    adresse: "",
   });
 
   const handleChange = (e) => {

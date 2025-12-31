@@ -1,19 +1,16 @@
 import React from 'react';
-import SearchBar from '../components/SearchBar.jsx';
 import Button from '../components/Button.jsx';
-import Categorie from './Categorie.jsx';
 import Footer from '../components/Footer.jsx';       
-const Home = () => {
+import Catalogue from './Catalogue.jsx';
+import { Panier } from '../components/Panier.jsx';
+
+
+export const Home = () => {
     return (  
-        <div>
-          
-            <SearchBar/>
+        <div> 
             <Button/>
-            <Categorie/>
+            <Catalogue/>
             <Footer/>
         </div> 
-
     );
 }
- 
-export default Home;

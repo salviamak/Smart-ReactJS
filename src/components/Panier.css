@@ -1,0 +1,155 @@
+/* ===== Conteneur principal ===== */
+.panier-container {
+  margin-top: 10%;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.panier-container h1 {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== Liste des articles ===== */
+.panier-item {
+  background: #e0e0e0;
+  border-radius: 16px;
+  padding: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Infos produit */
+.item-info h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.item-info p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #555;
+}
+
+/* ===== Actions quantité ===== */
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.item-actions button {
+  background: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.item-actions button:hover {
+  transform: scale(1.05);
+}
+
+.item-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quantite {
+  font-weight: bold;
+}
+
+/* ===== Total par article ===== */
+.item-total p {
+  font-weight: bold;
+  color: red;
+  margin: 0;
+}
+
+/* ===== COLONNE DROITE ===== */
+.livraison {
+  background: #e0e0e0;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.livraison h3 {
+  margin: 0 0 15px;
+  font-size: 16px;
+}
+
+/* Champs livraison */
+.livraison input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.livraison input:focus {
+  outline: none;
+  border-color: #6ac36a;
+}
+
+/* ===== Total panier ===== */
+.panier-total {
+  margin-top: 20px;
+  background: #e0e0e0;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.panier-total h2 {
+  margin: 0 0 15px;
+}
+
+/* Boutons */
+.item-panier {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.item-panier button {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.item-panier button:first-child {
+  background: red;
+  color: white;
+}
+
+.item-panier button:last-child {
+  background: #6ac36a;
+  color: black;
+}
+
+.item-panier button:hover {
+  opacity: 0.9;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .panier-container {
+    grid-template-columns: 1fr;
+  }
+
+  .panier-container h1 {
+    grid-column: auto;
+  }
+}
