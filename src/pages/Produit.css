@@ -1,0 +1,104 @@
+/* Carte produit principale */
+.produit-card {
+  width: 260px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin: 15px;
+}
+
+.produit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Image du produit */
+.produit-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Contenu de la carte */
+.produit-contenu {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.produit-nom {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  margin: 0;
+}
+
+.produit-prix {
+  color: #4f46e5;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Bouton afficher/masquer description */
+.btn-description {
+  background: #e0e0e0;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.btn-description:hover {
+  background: #d1d1d1;
+}
+
+/* Description du produit */
+.produit-description {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 0;
+}
+
+/* Section avis */
+.produit-avis h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #222;
+}
+
+.produit-avis p {
+  font-size: 13px;
+  color: #555;
+  margin: 3px 0 0 0;
+}
+
+/* Bouton Ajouter au panier */
+.btn-ajouter-panier {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.btn-ajouter-panier:hover {
+  background: #4338ca;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .produit-card {
+    width: 100%;
+    margin: 10px 0;
+  }
+}

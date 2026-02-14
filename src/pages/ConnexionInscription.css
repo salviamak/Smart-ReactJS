@@ -1,65 +1,74 @@
-.authWrapper {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #e5e5e5;
+.auth-container {
+  max-width: 420px;
+  margin: 150px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  font-family: Arial, sans-serif;
 }
 
-.authContainer {
-  background: #fff;
-  display: flex;
-  gap: 40px;
-  padding: 50px;
-  border-radius: 14px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
 }
 
-.authBox {
+.auth-container form {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  width: 280px;
 }
 
-.authBox h2 {
-  text-align: center;
-  margin-bottom: 15px;
+.auth-container input {
+  padding: 12px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
 }
 
-.authBox input {
-  padding: 10px 14px;
-  border-radius: 20px;
-  border: none;
-  background: #e0e0e0;
+.auth-container input:focus {
+  border-color: #d88b17;
   outline: none;
+  box-shadow: 0 0 0 2px rgba(79,70,229,.2);
 }
 
-.btn {
-  margin-top: 15px;
-  align-self: center;
-  padding: 8px 25px;
-  border-radius: 20px;
-  border: none;
+.auth-container span {
+  color: #e11d48;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.auth-container button[type="submit"] {
   background: #f47c3c;
   color: white;
-  font-weight: 600;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
   cursor: pointer;
+  margin-top: 10px;
+  font-size: 15px;
 }
 
-.btn:hover {
-  background: #d96500;
+.auth-container button[type="submit"]:hover {
+  background: #dd930a;
 }
 
-.link {
-  font-size: 13px;
+.success {
+  color: #16a34a;
   text-align: center;
-  color: #444;
-  text-decoration: none;
+  margin-top: 15px;
+  font-weight: bold;
 }
 
-.divider {
-  width: 2px;
-  background: #000;
-  opacity: 0.4;
+.switch {
+  background: none;
+  border: none;
+  color: #f47c3c;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.switch:hover {
+  text-decoration: underline;
 }

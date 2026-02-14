@@ -1,132 +1,143 @@
-/* ===== Conteneur principal ===== */
+/* ===== CONTENEUR PRINCIPAL ===== */
 .panier-container {
-  margin-top: 10%;
-  padding: 0 40px;
+  margin-top: 8%;
+  padding: 0 40px 60px;
   display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 30px;
-  align-items: start;
+  grid-template-columns: 1fr 360px;
+  gap: 40px;
 }
 
+/* TITRE */
 .panier-container h1 {
   grid-column: 1 / -1;
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
+  font-size: 28px;
 }
 
-/* ===== Liste des articles ===== */
+/* ===== GRILLE PRODUITS ===== */
+.panier-produits {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* ===== CARTE PRODUIT ===== */
 .panier-item {
   background: #e0e0e0;
-  border-radius: 16px;
-  padding: 15px;
-  margin-bottom: 15px;
+  border-radius: 22px;
+  padding: 18px;
   display: flex;
+  gap: 15px;
   align-items: center;
   justify-content: space-between;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+  transition: all 0.25s ease;
 }
 
-/* Infos produit */
+.panier-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 22px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.panier-item img {
+  width: 120px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: white;
+  padding: 4px;
+}
+
+/* INFOS */
 .item-info h3 {
   margin: 0;
   font-size: 16px;
+  font-weight: 600;
 }
 
 .item-info p {
-  margin: 4px 0 0;
-  font-size: 13px;
+  font-size: 15px;
+  margin-top: 5px;
   color: #555;
+  font-weight: bold;
+  
 }
 
-/* ===== Actions quantité ===== */
+/* ===== QUANTITÉ ===== */
 .item-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
 
 .item-actions button {
   background: white;
   border: none;
-  border-radius: 6px;
-  padding: 4px 10px;
-  font-size: 16px;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-size: 18px;
   cursor: pointer;
-  transition: transform 0.2s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease;
 }
 
 .item-actions button:hover {
-  transform: scale(1.05);
-}
-
-.item-actions button:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
+  transform: scale(1.08);
 }
 
 .quantite {
-  font-weight: bold;
+  font-weight: 600;
 }
 
-/* ===== Total par article ===== */
+/* ===== TOTAL PRODUIT ===== */
 .item-total p {
-  font-weight: bold;
   color: red;
-  margin: 0;
-}
-
-/* ===== COLONNE DROITE ===== */
-.livraison {
-  background: #e0e0e0;
-  border-radius: 16px;
-  padding: 20px;
-}
-
-.livraison h3 {
-  margin: 0 0 15px;
+  font-weight: bold;
   font-size: 16px;
 }
 
-/* Champs livraison */
+/* ===== COLONNE DROITE ===== */
+.livraison,
+.panier-total {
+  background: #e0e0e0;
+  border-radius: 22px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* INPUTS */
 .livraison input {
   width: 100%;
-  padding: 10px 12px;
-  margin-bottom: 12px;
-  border-radius: 10px;
+  padding: 12px;
+  border-radius: 12px;
   border: 1px solid #ccc;
+  margin-bottom: 14px;
   font-size: 14px;
 }
 
 .livraison input:focus {
-  outline: none;
   border-color: #6ac36a;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(106,195,106,0.25);
 }
 
-/* ===== Total panier ===== */
-.panier-total {
-  margin-top: 20px;
-  background: #e0e0e0;
-  border-radius: 16px;
-  padding: 20px;
-}
-
-.panier-total h2 {
-  margin: 0 0 15px;
-}
-
-/* Boutons */
+/* ===== BOUTONS ===== */
 .item-panier {
   display: flex;
-  justify-content: space-between;
-  gap: 10px;
+  gap: 12px;
 }
 
 .item-panier button {
   flex: 1;
+  padding: 12px;
   border: none;
-  padding: 10px;
-  border-radius: 20px;
+  border-radius: 25px;
   cursor: pointer;
   font-weight: 600;
+  transition: 0.2s;
 }
 
 .item-panier button:first-child {
@@ -140,16 +151,18 @@
 }
 
 .item-panier button:hover {
+  transform: translateY(-2px);
   opacity: 0.9;
 }
 
-/* ===== Responsive ===== */
+/* ===== RESPONSIVE ===== */
 @media (max-width: 900px) {
   .panier-container {
     grid-template-columns: 1fr;
+    padding: 0 20px 50px;
   }
 
-  .panier-container h1 {
-    grid-column: auto;
+  .panier-produits {
+    grid-template-columns: 1fr;
   }
 }

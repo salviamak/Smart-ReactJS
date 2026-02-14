@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Articles from './Articles';
-import { Panier } from '../components/Panier';
+import {usePanier} from '../components/PanierContext'
+
 
 import './Catalogue.css';
 
@@ -34,7 +35,7 @@ const Catalogue = () => {
 
   const handleAddToCart = (item) => {
     ajouter(item);
-    alert(`${item.nom} ajouté au panier`);
+    alert(`${item.titre} ajouté au panier`);
   };
 
   if (chargement) {
