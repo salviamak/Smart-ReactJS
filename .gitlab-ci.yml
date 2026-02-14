@@ -1,0 +1,13 @@
+stages:
+  - test
+
+cache:
+  paths:
+    - node_modules/
+
+test_app:
+  stage: test
+  image: node:18
+  script:
+    - npm install
+    - npm test -- --watchAll=false
